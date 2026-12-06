@@ -1,6 +1,6 @@
 {
   "username": "FakerFAME",
-  "generated_at": "2026-12-05T20:28:45Z",
+  "generated_at": "2026-12-06T07:30:45Z",
   "source": "https://github.com/users/FakerFAME/contributions",
   "total_contributions": 168,
   "calendar_total": 168,
@@ -13,7 +13,6 @@
     "level": 4
   },
   "monthly_totals": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 0,
     "2026-02": 0,
@@ -29,41 +28,6 @@
     "2026-12": 0
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1881,6 +1845,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
